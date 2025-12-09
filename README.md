@@ -1468,19 +1468,12 @@ This project is licensed under the MIT License.
 
 - Built with best practices from Node.js, Express, and TypeScript communities
 - Inspired by clean architecture principles
-- Thanks to all contributors and maintainers
 
 ## 📧 Support
 
 For support and questions:
 - Create an issue in the repository
 - Email: morizuqshoneye@gmail.com
-
-## 🔗 Related Links
-
-- [Frontend Repository](#) (if applicable)
-- [API Documentation](#) (if using Swagger/Postman)
-- [Project Website](#)
 
 ---
 
